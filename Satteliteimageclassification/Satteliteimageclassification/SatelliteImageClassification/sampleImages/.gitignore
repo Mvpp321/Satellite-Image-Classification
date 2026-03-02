@@ -1,0 +1,18 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environment
+venv/
+
+# Ignore executable files
+*.exe
+
+# Ignore model files (if large)
+model/
+
+# Ignore dataset (if large)
+Dataset/
+
+# Ignore VS Code settings
+.vscode/
